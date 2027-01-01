@@ -72,4 +72,4 @@ pytest                      # 7 tests
 ## Limitations
 Yearly growth assumes recent growth continues. Policy changes and shocks are not modelled. The API has no login.
 
-*Learning project built with AI assistance. Not financial advice.*
+*Learning project built with dummy dataset. Not financial advice.*
